@@ -1,0 +1,7 @@
+# AsiBook – Flutter App
+
+Mobile application for the AsiBook Library Management System.
+
+## Run
+flutter pub get
+flutter run
